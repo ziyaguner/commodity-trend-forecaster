@@ -13,7 +13,16 @@
 
 <br/>
 
-![Uygulama Ekran Görüntüsü](./preview.png)
+### 📸 Gerçek Uygulama Ekran Görüntüleri
+
+<p align="center">
+  <img src="./ss1.png" alt="Canlı Analiz - Altın" width="48%" style="border-radius: 8px; border: 1px solid #333;" />
+  &nbsp;
+  <img src="./ss3.png" alt="Canlı Analiz - Gümüş" width="48%" style="border-radius: 8px; border: 1px solid #333;" />
+</p>
+<p align="center">
+  <img src="./ss2.png" alt="Backtest Paneli" width="60%" style="border-radius: 8px; border: 1px solid #333;" />
+</p>
 
 </div>
 
