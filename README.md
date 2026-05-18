@@ -13,15 +13,10 @@
 
 <br/>
 
-### 📸 Gerçek Uygulama Ekran Görüntüleri
+### 📸 Uygulama Arayüzü
 
 <p align="center">
-  <img src="./ss1.png" alt="Canlı Analiz - Altın" width="48%" style="border-radius: 8px; border: 1px solid #333;" />
-  &nbsp;
-  <img src="./ss3.png" alt="Canlı Analiz - Gümüş" width="48%" style="border-radius: 8px; border: 1px solid #333;" />
-</p>
-<p align="center">
-  <img src="./ss2.png" alt="Backtest Paneli" width="60%" style="border-radius: 8px; border: 1px solid #333;" />
+  <img src="./ss1.png" alt="Sadeleştirilmiş Tahmin Monitörü" width="80%" style="border-radius: 8px; border: 1px solid #333;" />
 </p>
 
 </div>
@@ -49,7 +44,7 @@
 ## 🛠️ Teknolojik Altyapı ve Mimarisi
 
 * **Dil:** `MATLAB` (Classdef OOP)
-* **Arayüz (GUI):** `uifigure`, `uigridlayout`, `uitabgroup`
+* **Arayüz (GUI):** `uifigure`, `uigridlayout`, `uipanel`
 * **Matematiksel Fonksiyonlar:** `pinv()` (Pseudo-inverse), `std()`, `sgolayfilt()`, `movmean()`
 * **Mimarî Yaklaşım:** Uygulama tamamen tek bir sınıf (`classdef`) üzerinden sarmalanmış olup global değişkenlerden arındırılmış temiz kod (Clean Code) prensiplerine uyar.
 
