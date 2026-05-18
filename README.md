@@ -16,7 +16,9 @@
 ### 📸 Uygulama Arayüzü
 
 <p align="center">
-  <img src="./ss1.png" alt="Sadeleştirilmiş Tahmin Monitörü" width="80%" style="border-radius: 8px; border: 1px solid #333;" />
+  <img src="./ss1.png" alt="Kısa Vadeli Tahmin (Taylor Serisi)" width="48%" style="border-radius: 8px; border: 1px solid #333;" />
+  &nbsp;
+  <img src="./ss3.png" alt="Uzun Vadeli Tahmin (Gauss-Newton)" width="48%" style="border-radius: 8px; border: 1px solid #333;" />
 </p>
 
 </div>
